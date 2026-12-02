@@ -121,11 +121,11 @@
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
+- [Agent Harnesses, Unfolded: OpenClaw vs Hermes Agent vs Pi vs DeepSeek Harness](https://dev.to/amananandrai/agent-harnesses-unfolded-openclaw-vs-hermes-agent-vs-pi-vs-deepseek-harness-3a8k)
 - [From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built "The Eighteen Days"](https://dev.to/amananandrai/from-a-feed-full-of-fable-52-demos-to-a-20-episode-indian-epic-how-i-built-the-eighteen-days-14mm)
 - [Are Blogs Still Worth Writing When Agents Do the Reading?](https://dev.to/amananandrai/are-blogs-still-worth-writing-when-agents-do-the-reading-4eg0)
 - [Blobasaur and the 4th Cross way: how Zerodha's ~35-person tech team keeps shipping open source](https://dev.to/amananandrai/blobasaur-and-the-4th-cross-way-how-zerodhas-35-person-tech-team-keeps-shipping-open-source-39o9)
 - [Loop Transformers: Thinking Deeper Without Getting Bigger (GLM-5.4 & Inkling 2 Mini)](https://dev.to/amananandrai/loop-transformers-thinking-deeper-without-getting-bigger-glm-54-inkling-2-mini-501m)
-- [Coding agents won't replace you, but they're changing what "senior" means](https://dev.to/amananandrai/coding-agents-wont-replace-you-but-theyre-changing-what-senior-means-18a4)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on my DEV profile](https://dev.to/amananandrai)
