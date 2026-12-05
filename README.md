@@ -121,11 +121,11 @@
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
+- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
 - [Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory](https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp)
 - [2027 is almost here: which AI developments are you most excited (or worried) about?](https://dev.to/amananandrai/2027-is-almost-here-which-ai-developments-are-you-most-excited-or-worried-about-2303)
 - [Agent Harnesses, Unfolded: OpenClaw vs Hermes Agent vs Pi vs DeepSeek Harness](https://dev.to/amananandrai/agent-harnesses-unfolded-openclaw-vs-hermes-agent-vs-pi-vs-deepseek-harness-3a8k)
 - [From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built "The Eighteen Days"](https://dev.to/amananandrai/from-a-feed-full-of-fable-52-demos-to-a-20-episode-indian-epic-how-i-built-the-eighteen-days-14mm)
-- [Are Blogs Still Worth Writing When Agents Do the Reading?](https://dev.to/amananandrai/are-blogs-still-worth-writing-when-agents-do-the-reading-4eg0)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on my DEV profile](https://dev.to/amananandrai)
