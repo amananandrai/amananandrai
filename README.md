@@ -121,11 +121,11 @@
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
+- [Five Libraries for Hand-Drawn Video in Remotion and HyperFrames](https://dev.to/amananandrai/five-libraries-for-hand-drawn-video-in-remotion-and-hyperframes-56do)
 - [Embeddings Explained: From LLM Internals to Vector Databases and RAG](https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b)
 - [Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.](https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d)
 - [NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk)
 - [From Self-Sustaining Agents to "Binge Building": Are We Entering Software’s Avatar Era?](https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci)
-- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on my DEV profile](https://dev.to/amananandrai)
