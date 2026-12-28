@@ -121,11 +121,11 @@
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
+- [Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8)
+- [5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At](https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh)
 - [AI in 2027: Efficiency, Guardrails, and the Post-Chatbot Era](https://dev.to/amananandrai/ai-in-2027-efficiency-guardrails-and-the-post-chatbot-era-4l19)
 - [Five Libraries for Hand-Drawn Video in Remotion and HyperFrames](https://dev.to/amananandrai/five-libraries-for-hand-drawn-video-in-remotion-and-hyperframes-56do)
 - [Embeddings Explained: From LLM Internals to Vector Databases and RAG](https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b)
-- [Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.](https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d)
-- [NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on my DEV profile](https://dev.to/amananandrai)
