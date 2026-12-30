@@ -121,11 +121,11 @@
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
+- [Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions](https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl)
 - [Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree](https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g)
 - [Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8)
 - [5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At](https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh)
 - [AI in 2027: Efficiency, Guardrails, and the Post-Chatbot Era](https://dev.to/amananandrai/ai-in-2027-efficiency-guardrails-and-the-post-chatbot-era-4l19)
-- [Five Libraries for Hand-Drawn Video in Remotion and HyperFrames](https://dev.to/amananandrai/five-libraries-for-hand-drawn-video-in-remotion-and-hyperframes-56do)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on my DEV profile](https://dev.to/amananandrai)
