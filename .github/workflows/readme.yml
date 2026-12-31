@@ -1,0 +1,16 @@
+name: Build profile README
+on:
+  push:
+    paths: [profile.yml, .github/workflows/readme.yml]
+  schedule:
+    - cron: "17 6 * * *"   # daily, to refresh your latest posts
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: readme
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: amananandrai/readme-themes@v1.2

@@ -1,0 +1,53 @@
+# Edit this file to change your profile. The README is rebuilt automatically.
+# Themes: arcane-academy, doomsday, wayfarers-road, primeval-valley
+theme: primeval-valley
+username: amananandrai
+name: Aman Anand Rai
+subtitle: [Machine Learning, Generative AI, Agentic Systems]
+tagline: Digging into Machine Learning & Generative AI, one discovery at a time.
+links: {devto: amananandrai, leetcode: aman_rai}
+about:
+  learning: Machine Learning and Generative AI
+  collaborating: Agentic AI projects, so reach out if you're building one
+  looking_for: Help and recommendations on new Gen AI tools
+tech:
+  Languages: [python, typescript, javascript]
+  ML / AI: [pytorch, tensorflow]
+  Web: [nodedotjs, tailwindcss]
+  Databases: [mongodb, mysql, postgresql]
+  Tools & Cloud: [git, docker, googlecloud, linux, vscode]
+projects:
+  - name: System Design Explainer
+    repo: amananandrai/system-design-explainer
+    live: https://system-design-explainer.vercel.app/
+    image: assets/system-design-explainer.png
+    about: Interactive explainer of how YouTube, Uber, Amazon and 30+ systems are built, with architectures switchable between AWS, GCP, Azure and open source.
+    tags: [TypeScript]
+  - name: Monuments of India
+    repo: amananandrai/monuments-of-india
+    live: https://monuments-of-india-nu.vercel.app
+    image: assets/monuments-of-india.png
+    about: 250 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.
+    tags: [three.js, JavaScript]
+  - name: Docuedit Pro
+    repo: amananandrai/document-editor-with-tiptap
+    live: https://document-editor-react-tiptap.vercel.app/
+    image: assets/document-editor.png
+    about: "A free browser-based document editor built around real pages: headers, footers, page numbers, equations and multilevel lists, with what you see matching the PDF."
+    tags: [React, TypeScript]
+  - name: LLM Explained
+    repo: amananandrai/llm-explained
+    live: https://llm-explained-lovat.vercel.app/
+    image: assets/llm-explained.png
+    about: "See how a language model works, one picture at a time: 42 interactive modules across 7 parts, from the maths primer to attention and production agents."
+    tags: [JavaScript]
+writing: {devto: amananandrai, count: 5, intro: "I write about ML and AI on [DEV](https://dev.to/amananandrai):"}
+stats: {url: https://my-github-readme-stats-sage.vercel.app}
+coding: {leetcode: aman_rai, hackerrank: aman_rai}
+communities:
+  - {site: stackoverflow, id: 5582833, label: Stack Overflow}
+  - {site: datascience, id: 84566, label: Data Science}
+  - {site: scifi, id: 96769, label: Sci-Fi}
+  - {site: movies, id: 60982, label: Movies}
+  - {site: hinduism, id: 13148, label: Hinduism}
+holopin: amananandrai
