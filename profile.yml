@@ -1,10 +1,10 @@
 # Edit this file to change your profile. The README is rebuilt automatically.
 # Themes: arcane-academy, doomsday, wayfarers-road, primeval-valley
-theme: primeval-valley
+theme: arcane-academy
 username: amananandrai
 name: Aman Anand Rai
 subtitle: [Machine Learning, Generative AI, Agentic Systems]
-tagline: Digging into Machine Learning & Generative AI, one discovery at a time.
+tagline: Learning the arcane arts of Machine Learning & Generative AI, one spell at a time.
 links: {devto: amananandrai, leetcode: aman_rai}
 about:
   learning: Machine Learning and Generative AI
