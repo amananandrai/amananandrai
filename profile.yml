@@ -23,11 +23,11 @@ projects:
     image: assets/system-design-explainer.png
     about: Interactive explainer of how YouTube, Uber, Amazon and 30+ systems are built, with architectures switchable between AWS, GCP, Azure and open source.
     tags: [TypeScript]
-  - name: Monuments of India
-    repo: amananandrai/monuments-of-india
-    live: https://monuments-of-india-nu.vercel.app
-    image: assets/monuments-of-india.png
-    about: 250 landmarks modelled in 3D, almost all at their real proportions. Pick one on the map or from the list, then drag to walk around it.
+  - name: Indian Monuments
+    repo: amananandrai/indian-monuments
+    live: https://indian-monuments-delta.vercel.app
+    image: assets/indian-monuments.jpg
+    about: Twenty-five Indian landmarks in interactive 3D, made entirely in code with three.js. Walk round each one, move the sun and name its parts.
     tags: [three.js, JavaScript]
   - name: Docuedit Pro
     repo: amananandrai/document-editor-with-tiptap
