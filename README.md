@@ -118,11 +118,11 @@
 I write about ML and AI on [DEV](https://dev.to/amananandrai):
 
 <!-- BLOG-POST-LIST:START -->
+- [Code or timeline? Two ways to time a title card](https://dev.to/amananandrai/code-or-timeline-two-ways-to-time-a-title-card-51h0)
+- [My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models](https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck)
+- [Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories](https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl)
 - [I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)
 - [Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions](https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl)
-- [Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree](https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g)
-- [Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8)
-- [5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At](https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More scrolls on my DEV profile](https://dev.to/amananandrai)
